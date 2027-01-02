@@ -4,6 +4,13 @@ _Align text on one or more separators_
 Unofficial repository of DrChip's (Charles Campbell) Alignment Tool for Vim:  
 http://www.drchip.org/astronaut/vim/align.html
 
+Contains AlignMaps as well, just like the original vimball. AlignMaps provides
+maps for common alignments, e.g. `\t=` to align at `=`. If you don't want them,
+add this to your _vimrc_:
+```vim
+let g:loaded_AlignMapsPlugin = 1
+```
+
 Depends on [cecutil](https://github.com/dr-chip-vim-scripts/cecutil).
 
 ## Installation
