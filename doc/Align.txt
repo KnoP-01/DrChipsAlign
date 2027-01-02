@@ -1,6 +1,6 @@
 *align.txt*	The Alignment Tool			Oct 21, 2016
 
-Author:    Charles E. Campbell      <NdrOchip@ScampbellPfamily.AbizM>
+Author:    Charles E. Campbell      <NcampObell@SdrPchip.AorgM-NOSPAM>
            (remove NOSPAM from Campbell's email first)
 Copyright: (c) 2004-2016 by Charles E. Campbell     	*Align-copyright*
            The VIM LICENSE applies to Align.vim, AlignMaps.vim, and Align.txt
@@ -73,7 +73,7 @@ Copyright: (c) 2004-2016 by Charles E. Campbell     	*Align-copyright*
 ||              |    |                                                       ||
 ++==============+====+=======================================================++
 ||  AlignCtrl   |    |  =Clrc-+:pPIWw [..list-of-separator-patterns..]       ||
-||              |    +-------------------------------------------------------++
+||              |    +-------------------------------------------------------+|
 ||              |    |  may be called as a command or as a function:         ||
 ||              |    |  :AlignCtrl =lp0P0W & \\                              ||
 ||              |    |  :call Align#AlignCtrl('=lp0P0W','&','\\')            ||
@@ -122,11 +122,11 @@ Copyright: (c) 2004-2016 by Charles E. Campbell     	*Align-copyright*
 ||              |    |    will clear the AlignCtrl                           ||
 ||              |    |    stack & set the default:  AlignCtrl "Ilp1P1=" '='  ||
 ||              |    |                                                       ||
-||              +----+-------------------------------------------------------++
+||              +----+-------------------------------------------------------+|
 ||  More args   |  More arguments are interpreted as describing separators   ||
-||              +------------------------------------------------------------++
+||              +------------------------------------------------------------+|
 ||   No args    |  AlignCtrl will display its current settings               ||
-++==============+============================================================++
+||==============+============================================================+|
 ||[range]Align  |   [..list-of-separators..]                                 ||
 ||[range]Align! |   [AlignCtrl settings] [..list-of-separators..]            ||
 ||              +------------------------------------------------------------+|
@@ -140,7 +140,7 @@ Copyright: (c) 2004-2016 by Charles E. Campbell     	*Align-copyright*
 ||              |   :[range]Align [list of separators]                       ||
 ||              |   :[range]call Align#Align(0)                              ||
 ||              |   :[range]call Align#Align(0,"list","of","separators",...) ||
-\===============+=============================================================/
+\=============================================================================/
 
 ==============================================================================
 3. Alignment Usage	*alignusage* *align-usage* *align-userguide* {{{1
